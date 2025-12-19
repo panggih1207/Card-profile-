@@ -1,16 +1,74 @@
-# React + Vite
+# Card Profile Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **Card Profile** web project built with **React.js** and **Tailwind CSS**, using **XML** as a structured data source. This project focuses on creating reusable components and a clean, responsive user interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🇮🇩 Deskripsi Proyek
 
-## React Compiler
+**Card Profile** adalah proyek antarmuka web sederhana yang dibuat menggunakan **React.js** dan **Tailwind CSS** untuk menampilkan informasi profil dalam bentuk kartu yang modern dan responsif.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Proyek ini menerapkan konsep **component-based** pada React, sehingga setiap bagian kartu (foto, nama, deskripsi, dan tombol aksi) dibuat sebagai komponen yang dapat digunakan kembali. Styling dilakukan dengan **Tailwind CSS** agar proses pengembangan lebih cepat dan konsisten tanpa menulis CSS manual.
 
-## Expanding the ESLint configuration
+Data profil dapat disimpan dan dikelola menggunakan **XML**, sehingga memudahkan pertukaran data dan integrasi dengan sistem lain.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🇬🇧 Project Description
+
+**Card Profile** is a simple web interface project built using **React.js** and **Tailwind CSS** to display profile information in a modern and responsive card layout.
+
+This project applies **component-based architecture**, where each card element (image, name, description, and action buttons) is built as a reusable React component. Tailwind CSS is used to speed up UI development and maintain design consistency without writing custom CSS.
+
+Profile data can be managed using **XML** as a structured data source, making it easier to organize and integrate data across systems.
+
+---
+
+## 🚀 Features
+
+* Responsive card profile layout
+* Reusable React components
+* Styled with Tailwind CSS
+* XML-based data structure
+* Clean and modern UI
+
+---
+
+## 🛠️ Tech Stack
+
+* **React.js**
+* **Tailwind CSS**
+* **XML**
+* JavaScript (ES6+)
+
+---
+
+## 📦 Installation & Setup
+
+```bash
+# Clone repository
+git clone https://github.com/username/card-profile-project.git
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+```
+
+---
+
+## 📚 Learning Purpose
+
+This project is suitable for beginners who want to learn:
+
+* React fundamentals
+* Props and component structure
+* Tailwind CSS workflow
+* Basic data handling using XML
+
+---
+
+## 📄 License
+
+This project is for learning and pers
